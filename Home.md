@@ -93,7 +93,7 @@ Policy profiles are defined using the standard [Schematron syntax](http://www.xm
 </iso:schema>
 ```
 
-In this particular example the Policy profile allows (and reports) the sue of CCITT compression, and does not permit the use of JPEG (DCT) compression. Each successful `<iso:report>` test generates a passed check message in the final Policy Report, and each failed `<iso:asset>` test adds a failed check message to the Policy Report.
+In this particular example the Policy profile allows (and reports) the sue of CCITT compression, and does not permit the use of JPEG (DCT) compression. Each successful `<iso:report>` test generates a passed check message in the final Policy Report, and each failed `<iso:assert>` test adds a failed check message to the Policy Report.
 
 ## Policy Report
 
